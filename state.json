@@ -20,6 +20,41 @@
    "query": "tiendas música Madrid Barcelona teclados sintetizadores email contacto",
    "date": "2026-11-26",
    "replied": false
+  },
+  "tienda@instrumentosaljarafe.es": {
+   "angle": "cadena",
+   "url": "https://www.instrumentosaljarafe.es/ocasion",
+   "query": "tienda segunda mano instrumentos musicales España contacto",
+   "date": "2026-11-30",
+   "replied": false
+  },
+  "admin@hispasonic.com": {
+   "angle": "cesion",
+   "url": "https://www.hispasonic.com/contacto",
+   "query": "tienda segunda mano instrumentos musicales España contacto",
+   "date": "2026-11-30",
+   "replied": false
+  },
+  "info@alquilerdeinstrumentos.com": {
+   "angle": "resena",
+   "url": "https://alquilerdeinstrumentos.com/",
+   "query": "alquiler y venta equipos música electrónica España contacto",
+   "date": "2026-11-30",
+   "replied": false
+  },
+  "info@musicalcampos.es": {
+   "angle": "demo",
+   "url": "https://musicalcampos.es/",
+   "query": "alquiler y venta equipos música electrónica España contacto",
+   "date": "2026-11-30",
+   "replied": false
+  },
+  "info@musicopolix.com": {
+   "angle": "resena",
+   "url": "https://musicopolix.com/tiendas",
+   "query": "tiendas música Valladolid Zaragoza teclados sintetizadores email",
+   "date": "2026-11-30",
+   "replied": false
   }
  },
  "blocked": [],
@@ -35,11 +70,23 @@
   "tiendas música Madrid Barcelona teclados sintetizadores email contacto",
   "tiendas música Valencia Sevilla instrumentos teclado contacto email",
   "distribuidores oficiales Roland instrumentos musicales España contacto",
-  "tiendas música Bilbao Málaga Zaragoza teclados sintetizadores email"
+  "tiendas música Bilbao Málaga Zaragoza teclados sintetizadores email",
+  "tienda segunda mano instrumentos musicales España contacto",
+  "alquiler y venta equipos música electrónica España contacto",
+  "tiendas música Valladolid Zaragoza teclados sintetizadores email"
  ],
  "replies": [],
  "log": [
   "2026-11-25: enviados 0",
-  "2026-11-26: enviados 4"
- ]
+  "2026-11-26: enviados 4",
+  "2026-11-30: enviados 5"
+ ],
+ "decisions": {},
+ "auto_replied": [],
+ "ladder": [],
+ "ig": {
+  "posts": [],
+  "followers": {}
+ },
+ "last_weekly": "2026-11-30"
 }

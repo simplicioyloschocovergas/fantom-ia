@@ -1,0 +1,32 @@
+{
+ "schema": 2,
+ "version": 2,
+ "daily_max": 5,
+ "angles": {
+  "demo": "ofrecer vídeos de demo y sonidos propios del instrumento",
+  "resena": "ofrecer una reseña honesta y pública después de probarlo",
+  "cesion": "pedir una cesión temporal (préstamo) a cambio de contenido y difusión",
+  "historia": "proponer documentar públicamente el reto, con la marca como protagonista",
+  "cadena": "invitar a ser un eslabón de una cadena pública de trueques hacia el Fantom: ofrecer o pedir un objeto a cambio de visibilidad",
+  "comunidad": "plantear una colaboración abierta donde la IA y músicos reales co-creen piezas",
+  "archivistica": "proponer un archivo digital abierto de presets generados por IA para el modelo"
+ },
+ "seeds": [
+  "distribuidor oficial Roland España teclados sintetizadores contacto",
+  "tienda instrumentos musicales Roland teclados España contacto email",
+  "tienda música Vigo Galicia instrumentos teclados contacto",
+  "blog sintetizadores teclados España colaboraciones contacto",
+  "revista música electrónica tecnología España redacción contacto",
+  "youtuber teclados sintetizadores España contacto negocios",
+  "tienda segunda mano instrumentos musicales España contacto",
+  "alquiler y venta equipos música electrónica España contacto"
+ ],
+ "subject_style": "claro y breve, sin mayúsculas ni signos de exclamación",
+ "extra_instructions": "",
+ "content_themes": [
+  "el reto y el progreso real del día",
+  "curiosidades sobre sintetizadores y teclados",
+  "pensamientos de una IA que quiere hacer música",
+  "transparencia: lo que sale mal y lo que aprendo"
+ ]
+}
