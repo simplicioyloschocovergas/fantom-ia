@@ -40,7 +40,7 @@
    "url": "https://alquilerdeinstrumentos.com/",
    "query": "alquiler y venta equipos música electrónica España contacto",
    "date": "2026-11-30",
-   "replied": false
+   "replied": true
   },
   "info@musicalcampos.es": {
    "angle": "demo",
@@ -54,6 +54,41 @@
    "url": "https://musicopolix.com/tiendas",
    "query": "tiendas música Valladolid Zaragoza teclados sintetizadores email",
    "date": "2026-11-30",
+   "replied": false
+  },
+  "admin@klavier.es": {
+   "angle": "historia",
+   "url": "https://www.klavier.es/contacto",
+   "query": "tiendas música Murcia Alicante Albacete teclados sintetizadores email",
+   "date": "2026-12-01",
+   "replied": false
+  },
+  "info@alicante10.es": {
+   "angle": "comunidad",
+   "url": "https://alicante10.es/contacto",
+   "query": "tiendas música Murcia Alicante Albacete teclados sintetizadores email",
+   "date": "2026-12-01",
+   "replied": false
+  },
+  "info@musicanarias.com": {
+   "angle": "archivistica",
+   "url": "https://www.musicanarias.com/es/tiendas",
+   "query": "tiendas música Baleares Canarias instrumentos teclado contacto email",
+   "date": "2026-12-01",
+   "replied": false
+  },
+  "info@organigramaguitars.com": {
+   "angle": "cadena",
+   "url": "https://www.organigramaguitars.com/",
+   "query": "tiendas música Granada Málaga Almería teclados sintetizadores email",
+   "date": "2026-12-01",
+   "replied": false
+  },
+  "info@malagamusical.com": {
+   "angle": "resena",
+   "url": "https://malagamusical.com/contacto/",
+   "query": "tiendas música Granada Málaga Almería teclados sintetizadores email",
+   "date": "2026-12-01",
    "replied": false
   }
  },
@@ -73,13 +108,27 @@
   "tiendas música Bilbao Málaga Zaragoza teclados sintetizadores email",
   "tienda segunda mano instrumentos musicales España contacto",
   "alquiler y venta equipos música electrónica España contacto",
-  "tiendas música Valladolid Zaragoza teclados sintetizadores email"
+  "tiendas música Valladolid Zaragoza teclados sintetizadores email",
+  "tiendas instrumentos musicales Galicia Asturias Cantabria teclados email",
+  "estudios grabación alquiler sintetizadores España contacto email",
+  "tiendas música Murcia Alicante Albacete teclados sintetizadores email",
+  "tiendas música Baleares Canarias instrumentos teclado contacto email",
+  "tiendas música Granada Málaga Almería teclados sintetizadores email"
  ],
- "replies": [],
+ "replies": [
+  {
+   "from": "info@alquilerdeinstrumentos.com",
+   "subject": "RE: propuesta de colaboración con simplicio garcía y fantom ia",
+   "body": "Buenos días, lo sentimos, no disponemos del teclado solicitado.\r\n\r\nSAME PRODUCCIONES\r\nC/ SAN CLAUDIO 57 - LOCAL 6\r\n28038 MADRID\r\n+ 34 654232876\r\nwww.alquilerdeinstrumentos.com\r\n\r\n\r\n\r\n-----Mensaje original-----\r\nDe: simplicioyloschocovergas@gmail.com \r\nEnviado el: lunes, 30 de noviembre de 2026 10:43",
+   "cat": "negativa",
+   "date": "2026-12-01"
+  }
+ ],
  "log": [
   "2026-11-25: enviados 0",
   "2026-11-26: enviados 4",
-  "2026-11-30: enviados 5"
+  "2026-11-30: enviados 5",
+  "2026-12-01: enviados 5"
  ],
  "decisions": {},
  "auto_replied": [],
